@@ -16,4 +16,12 @@ Welcome to the FullStackDev wiki!
 1. * **AutoCreate Docker Images based of the backend**
 1. * **Docker Compose for easy deployment**
 
-## 
+## Inter Service communication
+1. * **Implement using RabbitMQ**
+1. * **Implement one instance of Kafka broker**
+
+## Security
+1. * **https without server cert enforced**
+1. * **https with cert validation**
+1. * **Stretch: Able to select particular TLS/SSL during handshake like TLSv1.1, TLSv1.2**
+1. * **Stretch: Able to select particular cipher suite during handshake**
