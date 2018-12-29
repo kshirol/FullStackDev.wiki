@@ -7,6 +7,9 @@ Welcome to the FullStackDev wiki!
    1. * **Basic HTTP Server**
 1. *    **Serves Static WebContent**
 1. *    **Serves Dynamic Content**
+1. *    **Multiple services with replicas**
+1. *    **Stretch: Multiple services with Micro-service Sharding**
+
 
 ## Database
 1. * **Initialize and Create MongoDB Instance**
