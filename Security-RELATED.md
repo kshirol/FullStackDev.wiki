@@ -1,8 +1,5 @@
 Stages of generating private, csr, crt and pem file.
 
-***
-
-***
 
 Easy way to understand: Just Remember the below 4 Extensions:
 
