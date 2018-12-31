@@ -2,7 +2,9 @@ Stages of generating private, csr, crt and pem file.
 
 ***
 
-Easy way to understand: Just Remember the 4 Extensions:
+***
+
+Easy way to understand: Just Remember the below 4 Extensions:
 
 1. Generate the **Private** Key that ends with *.key like **server.key**
 2. Generate a CSR (Certificate Signing Request) ends with ***.csr**.
